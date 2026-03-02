@@ -1,0 +1,4 @@
+modelo,rmse_apos_tuning,r2_apos_tuning,tempo_busca_s,melhores_params
+Random Forest,3.1456011176661813,0.9928828670598433,29.108381032943726,"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 200}"
+Gradient Boosting,3.0519842666253134,0.9933001919855152,22.444718599319458,"{'learning_rate': 0.05, 'max_depth': 5, 'n_estimators': 200}"
+MLP,3.282935546202277,0.9922478442475587,5.089741945266724,"{'alpha': 0.0001, 'hidden_layer_sizes': (128, 64), 'learning_rate_init': 0.001}"

@@ -1,0 +1,20 @@
+# Ambiente virtual Python
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos temporários do Word
+~$*.docx
+
+# Arquivos de geração do DOCX (não fazem parte do projeto de simulação)
+simulacao/generate_docx.py
+simulacao/generate_docx_v2.py
+simulacao/read_docx.py
+simulacao/TCC_text.txt
+
+# Dados sensíveis / grandes demais para o Pages (manter fora do git)
+# Descomente se não quiser subir os .docx:
+# *.docx
