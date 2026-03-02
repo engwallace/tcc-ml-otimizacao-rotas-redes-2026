@@ -11,7 +11,7 @@
 
 ## 🌐 Página de Resultados (GitHub Pages)
 
-**[https://engwallace.github.io/tcc-ml-otimizacao-rotas-redes-2026/](https://engwallace.github.io/tcc-ml-otimizacao-rotas-redes-2026/)**
+**<a href="https://engwallace.github.io/tcc-ml-otimizacao-rotas-redes-2026/" target="_blank">https://engwallace.github.io/tcc-ml-otimizacao-rotas-redes-2026/</a>**
 
 A página interativa contém todos os resultados experimentais: gráficos, tabelas, testes estatísticos e galeria completa de figuras.
 
