@@ -207,7 +207,7 @@ def plot_scenario_comparison(scenario_results: Dict, filepath: Optional[str] = N
         x = np.arange(len(scenarios))
         width = 0.35
 
-        bars1 = ax.bar(x - width/2, traditional_vals, width, label='Dijkstra (Tradicional)',
+        bars1 = ax.bar(x - width/2, traditional_vals, width, label='Hop Count (Tradicional)',
                        color='#FF5722', alpha=0.85, edgecolor='white')
         bars2 = ax.bar(x + width/2, ml_vals, width, label='Melhor ML',
                        color='#2196F3', alpha=0.85, edgecolor='white')

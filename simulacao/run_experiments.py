@@ -13,15 +13,15 @@ Uso: python run_experiments.py
 
 import sys
 import os
-import io
 import json
 import time
 from typing import Dict
 import numpy as np
 import pandas as pd
 
-# Fix encoding for Windows console
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+# Fix encoding for Windows console without replacing stdout on import.
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8')
 
 sys.path.insert(0, os.path.dirname(__file__))
 

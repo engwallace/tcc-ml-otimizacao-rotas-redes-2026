@@ -18,7 +18,6 @@ Engenharia da Computação - 2026
 
 import sys
 import os
-import io
 import time
 import warnings
 import numpy as np
@@ -28,7 +27,8 @@ from sklearn.model_selection import GridSearchCV, learning_curve, train_test_spl
 from sklearn.preprocessing import StandardScaler
 
 warnings.filterwarnings('ignore')
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8')
 sys.path.insert(0, os.path.dirname(__file__))
 
 from network_simulator import NetworkSimulator

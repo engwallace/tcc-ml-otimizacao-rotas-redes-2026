@@ -28,6 +28,7 @@ Este trabalho realiza uma análise comparativa de **sete algoritmos de aprendiza
 ```
 .
 ├── index.html                        # Página de resultados (GitHub Pages)
+├── requirements.txt                  # Dependências Python para reprodução
 ├── simulacao/
 │   ├── network_simulator.py          # Simulador de rede (malha parcial, 16-64 nós)
 │   ├── ml_models.py                  # Treinamento e avaliação dos 7 modelos de ML
@@ -93,27 +94,28 @@ Este trabalho realiza uma análise comparativa de **sete algoritmos de aprendiza
 
 | Modelo | R² | RMSE (ms) | MAE (ms) | MAPE |
 |--------|-----|-----------|----------|------|
-| **MLP Neural Network** | **0,9934** | **3,030** | 1,853 | 5,42% |
-| Gradient Boosting | 0,9931 | 3,096 | **1,754** | **4,46%** |
+| MLP Neural Network | 0,9934 | 3,030 | 1,853 | 5,42% |
+| Gradient Boosting | 0,9931 | 3,096 | 1,754 | 4,46% |
 | Random Forest | 0,9925 | 3,221 | 1,801 | 4,28% |
-| SVR | 0,9858 | 4,438 | 2,609 | 5,84% |
-| Árvore de Decisão | 0,9831 | 4,908 | 2,310 | 4,91% |
-| Ridge Regression | 0,9646 | 7,156 | 5,094 | 13,87% |
-| Regressão Linear | 0,9646 | 7,156 | 5,094 | 13,87% |
+| Árvore de Decisão | 0,9904 | 3,647 | 1,991 | 4,78% |
+| SVR (RBF) | 0,9833 | 4,818 | 1,897 | 4,93% |
+| Regressão Linear | 0,9557 | 7,844 | 5,038 | 24,26% |
+| Ridge Regression | 0,9557 | 7,844 | 5,038 | 24,26% |
 
 ### Comparação Tríplice (cenário Alta carga)
 
 | Método | Latência Média | Redução vs. Hop Count |
 |--------|---------------|----------------------|
-| Hop Count | 35,02 ms | — |
-| **ML** | **24,08 ms** | **−30,7%** |
-| Dijkstra ponderado | 23,85 ms | −31,9% |
+| Hop Count | 35,63 ms | — |
+| **ML** | **25,43 ms** | **−28,6%** |
+| Dijkstra ponderado | 24,94 ms | −30,0% |
 
 ### Testes Estatísticos
 
 - **ML vs. Hop Count:** p < 0,001 em todos os cenários ✓ (diferença significativa)
 - **ML vs. Dijkstra:** p > 0,76 em todos os cenários (desempenho equivalente)
 - O ML aprende a **aproximar a solução ótima** do Dijkstra com potencial de adaptação dinâmica
+- Na avaliação por cenário de carga, o ML Best atingiu redução de 30,7% em alta carga.
 
 ---
 
@@ -124,7 +126,7 @@ Este trabalho realiza uma análise comparativa de **sete algoritmos de aprendiza
 ```bash
 python -m venv .venv
 .venv\Scripts\activate          # Windows
-pip install networkx scikit-learn numpy pandas matplotlib scipy python-docx
+pip install -r requirements.txt
 ```
 
 ### Executar
